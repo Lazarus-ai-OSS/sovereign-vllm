@@ -10,7 +10,7 @@ permissions:
   id-token: write
 
 env:
-  REGISTRY: ghcr.io/lazarus-ai-research
+  REGISTRY: ghcr.io/lazarus-ai-oss
   LLAMA_VERSION: b11459
   LLAMA_SHA256: 04cd4ab4fd748af1abc02d8d1759b55121141a377c97c297192e9608de2e8c4e
   # stable-diffusion.cpp serves image deployments; its Metal build ships
